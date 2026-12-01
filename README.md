@@ -92,3 +92,6 @@ Puedes verla [aquí](/Paquete/).
 Contribución de prueba.
 
 Contribución adicional hecha desde el mismo GitHub.
+
+Edición extra.
+
